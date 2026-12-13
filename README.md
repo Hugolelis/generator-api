@@ -359,7 +359,16 @@ The API enforces a global rate limit of **40 requests per minute** per IP. When 
 
 ## Author
 
-[Hugolelis](https://github.com/Hugolelis)
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Hugolelis">
+        <img src="https://github.com/Hugolelis.png?size=100" width="100" alt="Hugolelis" /><br />
+        <sub><b>Hugolelis</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
