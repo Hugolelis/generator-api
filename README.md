@@ -2,9 +2,9 @@
 
 <div align="left">
 
-[![Status](https://img.shields.io/badge/Status-Active-fb923c?style=for-the-badge&labelColor=161616&logoColor=white)]()
-[![Version](https://img.shields.io/badge/Version-1.0.0-2a2a2a?style=for-the-badge&labelColor=161616&logoColor=white)]()
-[![License](https://img.shields.io/badge/License-MIT-2a2a2a?style=for-the-badge&labelColor=161616&logoColor=white)](LICENSE)
+[![Status](https://img.shields.io/badge/Status-Active-2ea44f?style=for-the-badge&labelColor=161616&logoColor=white)]()
+[![Version](https://img.shields.io/badge/Version-1.0.0-fe7d37?style=for-the-badge&labelColor=161616&logoColor=white)]()
+[![License](https://img.shields.io/badge/License-MIT-007ec6?style=for-the-badge&labelColor=161616&logoColor=white)](LICENSE)
 
 </div>
 
@@ -359,16 +359,9 @@ The API enforces a global rate limit of **40 requests per minute** per IP. When 
 
 ## Author
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/Hugolelis">
-        <img src="https://github.com/Hugolelis.png?size=100" width="100" alt="Hugolelis" /><br />
-        <sub><b>Hugolelis</b></sub>
-      </a>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/Hugolelis"><img src="https://github.com/Hugolelis.png?size=96" width="48" height="48" alt="Hugolelis" title="Hugolelis" /></a>
+
+**[Hugolelis](https://github.com/Hugolelis)** · [LinkedIn](https://www.linkedin.com/in/hugo-de-lelis-120922356/) · [Portfolio](https://hugolelis-dev.vercel.app/)
 
 ---
 
